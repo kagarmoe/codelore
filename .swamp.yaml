@@ -6,3 +6,4 @@ tools:
 defaultVault: default
 gitignoreManaged: true
 upgradedAt: "2026-12-29T11:12:29.447Z"
+extensionInstallPolicy: trusted
