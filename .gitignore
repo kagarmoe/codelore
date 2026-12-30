@@ -32,3 +32,6 @@ infra/neo4j/plugins/
 .claude/scheduled_tasks.lock
 .claude/scheduled_tasks.json
 # END swamp managed section
+
+# Skill copies swamp makes for other agents; `swamp extension install` puts them back
+/.agents/skills/
